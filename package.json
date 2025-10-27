@@ -16,14 +16,19 @@
   "engines": {
     "cordova": ">=9.0.0"
   },
-  "author": "Boris Kamenov",
+  "author": "MandyMF",
+  "contributors": [
+    {
+      "name": "Boris Kamenov"
+    }
+  ],
   "license": "Apache 2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MandyMF/cordova-plugin-google-pay.git"
+    "url": "https://github.com/fonoma/cordova-plugin-google-pay.git"
   },
   "bugs": {
-    "url": "https://github.com/MandyMF/cordova-plugin-google-pay/issues"
+    "url": "https://github.com/fonoma/cordova-plugin-google-pay/issues"
   },
-  "homepage": "https://github.com/MandyMF/cordova-plugin-google-pay"
+  "homepage": "https://github.com/fonoma/cordova-plugin-google-pay"
 }
